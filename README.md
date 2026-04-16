@@ -1,42 +1,83 @@
-<h1 align="center">Hi 👋, I'm Your Name</h1>
-<h3 align="center">Frontend Developer | Coder | Learner</h3>
+<h1 align="center">Hi 👋, I'm Keshav Bhardwaj</h1>
+<h3 align="center">Full Stack Developer | AI Enthusiast | Competitive Programmer</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Welcome+to+my+GitHub!;Web+Developer;Open+Source+Learner" />
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;AI+Intern;DSA+Problem+Solver;Always+Learning+New+Things" />
 </p>
 
 ---
 
-### 🚀 About Me
-- 🌱 Learning React & Node.js
-- 💻 Building cool projects
-- 📫 Reach me: your@email.com
+## 🚀 About Me
+
+- 🎓 B.Tech CSE Student at AKTU University
+- 💻 Passionate about Full Stack Development & AI
+- 🌱 Currently learning Advanced DSA and System Design
+- 📫 Reach me at: **keshavbhardwaj1275@gmail.com**
 
 ---
 
-### 🛠 Skills
-![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
+## 🛠 Tech Stack
+
+### 💻 Languages
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-lightgrey?style=for-the-badge&logo=mysql)
+
+### 🌐 Frontend
+![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-white?style=for-the-badge&logo=next.js)
+![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-cyan?style=for-the-badge&logo=tailwind-css)
+
+### ⚙ Backend
+![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
+![Express.js](https://img.shields.io/badge/Express.js-grey?style=for-the-badge&logo=express)
+
+### 🗄 Databases
+![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+
+### 🧰 Tools
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
+![Postman](https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman)
+![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
 
 ---
 
-### 📊 GitHub Stats
+## 📌 Featured Projects
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight)
+### 🎓 Student Management System
+- Java Swing based desktop app
+- Multi-admin authentication
+- JDBC + MySQL integration
+- Grade computation system
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOURUSERNAME&theme=tokyonight)
-<!--
-**Keshavbhardwaj1275/Keshavbhardwaj1275** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛣 Raasta Fix
+- Civic issue reporting platform
+- Next.js + TypeScript
+- AI Chatbot + Voice Recognition
+- Geolocation Tracking
+- Role-based Dashboards
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Keshavbhardwaj1275&layout=compact&theme=tokyonight)
+
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/keshav-bhardwaj-a2bb04215)
+
+[![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail)](mailto:keshavbhardwaj1275@gmail.com)
+
+---
+
+<p align="center">⭐️ From Keshavbhardwaj1275 with dedication 🚀</p>
