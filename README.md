@@ -77,29 +77,24 @@
 <tr>
 <td width="50%" valign="top">
 
-### SmartQueue  
-Token-based queue management system that reduces waiting time and crowd congestion.
+### 🛣 Raasta Fix  
+Smart civic issue reporting platform with AI support.
 
-**Stack:** React, TypeScript, Supabase, Tailwind
+**Tech:** Next.js, TypeScript, MongoDB
 
-[![Live](https://img.shields.io/badge/LIVE-grey?style=for-the-badge)](#)
-[![Demo](https://img.shields.io/badge/DEMO-green?style=for-the-badge)](#)
-[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
-[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275)
+[![Profile](https://img.shields.io/badge/View_Profile-blue?style=for-the-badge)](https://github.com/Keshavbhardwaj1275)
 
 </td>
 
 <td width="50%" valign="top">
 
-### Raasta-Fix  
-Smart platform to digitally resolve service requests.
+### 🎓 Student Management System  
+Desktop app for admin/student management.
 
-**Stack:** React, MongoDB, Tailwind
+**Tech:** Java, Swing, JDBC, MySQL
 
-[![Live](https://img.shields.io/badge/LIVE-grey?style=for-the-badge)](#)
-[![Demo](https://img.shields.io/badge/DEMO-green?style=for-the-badge)](#)
-[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
-[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275)
 
 </td>
 </tr>
@@ -107,32 +102,27 @@ Smart platform to digitally resolve service requests.
 <tr>
 <td width="50%" valign="top">
 
-### Portfolio Master  
-All-in-one digital portfolio platform.
+### 🤖 AI Projects  
+Automation / chatbot / ML experiments.
 
-**Stack:** React, MongoDB, Supabase
+**Tech:** Python, APIs, AI Tools
 
-[![Live](https://img.shields.io/badge/LIVE-grey?style=for-the-badge)](#)
-[![Demo](https://img.shields.io/badge/DEMO-green?style=for-the-badge)](#)
-[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
-[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+[![Repositories](https://img.shields.io/badge/View_Repos-black?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275?tab=repositories)
 
 </td>
 
 <td width="50%" valign="top">
 
-### SBI ATM System  
-Java-based ATM simulation system.
+### 💼 Portfolio Website  
+Personal portfolio and project showcase.
 
-**Stack:** Java, Swing, JDBC
+**Tech:** React, Tailwind, Vercel
 
-[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
-[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+[![Profile](https://img.shields.io/badge/Visit_Profile-blue?style=for-the-badge)](https://github.com/Keshavbhardwaj1275)
 
 </td>
 </tr>
 </table>
-
 ---
 
 ## 📊 GitHub Stats
