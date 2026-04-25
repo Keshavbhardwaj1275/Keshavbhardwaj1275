@@ -48,20 +48,67 @@
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-### 🎓 Student Management System
-- Java Swing based desktop app
-- Multi-admin authentication
-- JDBC + MySQL integration
-- Grade computation system
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🛣 Raasta Fix
-- Civic issue reporting platform
-- Next.js + TypeScript
-- AI Chatbot + Voice Recognition
-- Geolocation Tracking
-- Role-based Dashboards
+### SmartQueue  
+Token-based queue management system that reduces waiting time and crowd congestion.
+
+**Stack:** React, TypeScript, Supabase, Tailwind
+
+[![Live](https://img.shields.io/badge/LIVE-grey?style=for-the-badge)](#)
+[![Demo](https://img.shields.io/badge/DEMO-green?style=for-the-badge)](#)
+[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
+[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+
+</td>
+
+<td width="50%" valign="top">
+
+### Raasta-Fix  
+Smart platform to digitally resolve service requests.
+
+**Stack:** React, MongoDB, Tailwind
+
+[![Live](https://img.shields.io/badge/LIVE-grey?style=for-the-badge)](#)
+[![Demo](https://img.shields.io/badge/DEMO-green?style=for-the-badge)](#)
+[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
+[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Portfolio Master  
+All-in-one digital portfolio platform.
+
+**Stack:** React, MongoDB, Supabase
+
+[![Live](https://img.shields.io/badge/LIVE-grey?style=for-the-badge)](#)
+[![Demo](https://img.shields.io/badge/DEMO-green?style=for-the-badge)](#)
+[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
+[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+
+</td>
+
+<td width="50%" valign="top">
+
+### SBI ATM System  
+Java-based ATM simulation system.
+
+**Stack:** Java, Swing, JDBC
+
+[![Source](https://img.shields.io/badge/SOURCE-grey?style=for-the-badge)](#)
+[![Code](https://img.shields.io/badge/CODE-blue?style=for-the-badge)](#)
+
+</td>
+</tr>
+</table>
 
 ---
 
