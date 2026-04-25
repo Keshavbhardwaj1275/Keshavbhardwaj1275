@@ -20,33 +20,55 @@
 
 <div align="center">
 
-### 💻 Languages  
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,python,mysql" />
-</p>
+<table>
+<tr>
+<td align="center" width="50%">
 
-### 🌐 Frontend  
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
-</p>
+### 💻 Languages
 
-### ⚙ Backend  
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,js,python,mysql&theme=dark" />
 
-### 🗄 Databases  
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-</p>
+</td>
 
-### 🧰 Tools & Platforms  
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode" />
-</p>
+<td align="center" width="50%">
+
+### 🌐 Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### ⚙ Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+
+</td>
+
+<td align="center" width="50%">
+
+### 🗄 Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+### 🧰 Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&theme=dark" />
+
+</td>
+</tr>
+</table>
 
 </div>
-
 ---
 
 ## 🚀 Featured Projects
