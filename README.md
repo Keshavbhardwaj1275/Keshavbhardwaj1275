@@ -1,17 +1,18 @@
 <h1 align="center">Hi 👋, I'm Keshav Bhardwaj</h1>
-<h3 align="center">Full Stack Developer | AI Enthusiast | Competitive Programmer</h3>
+<h3 align="center">Full Stack Developer | AI Enthusiast | Problem Solver</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;AI+Intern;DSA+Problem+Solver;Always+Learning+New+Things" />
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;Building+Real+World+Projects;AI+Enthusiast;Always+Learning+New+Things" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.Tech CSE Student at AKTU University
-- 💻 Passionate about Full Stack Development & AI
-- 🌱 Currently learning Advanced DSA and System Design
+- 🎓 B.Tech CSE Student at AKTU University  
+- 💻 Full Stack Developer focused on scalable web applications  
+- 🤖 Interested in AI-powered products and automation  
+- 🌱 Currently learning Advanced DSA, System Design & Backend Engineering  
 - 📫 Reach me at: **keshavbhardwaj1275@gmail.com**
 
 ---
@@ -44,7 +45,7 @@
 
 ### ⚙ Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" />
 
 </td>
 
@@ -62,13 +63,14 @@
 
 ### 🧰 Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode,render&theme=dark" />
 
 </td>
 </tr>
 </table>
 
 </div>
+
 ---
 
 ## 🚀 Featured Projects
@@ -78,23 +80,24 @@
 <td width="50%" valign="top">
 
 ### 🛣 Raasta Fix  
-Smart civic issue reporting platform with AI support.
+AI-powered civic issue reporting platform with complaint tracking, dashboards, and geolocation support.
 
 **Tech:** Next.js, TypeScript, MongoDB
 
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275)
-[![Profile](https://img.shields.io/badge/View_Profile-blue?style=for-the-badge)](https://github.com/Keshavbhardwaj1275)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=vercel)](https://raasta-fix.vercel.app)
+[![Code](https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275/RAASTA-FIX)
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🎓 Student Management System  
-Desktop app for admin/student management.
+### ✈️ YATRI.in  
+Smart travel & pilgrimage planning platform with responsive UI and secure login system.
 
-**Tech:** Java, Swing, JDBC, MySQL
+**Tech:** Python, Flask, HTML, CSS, JavaScript
 
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge)](https://yatri-in.onrender.com)
+[![Code](https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275/YATRI.in)
 
 </td>
 </tr>
@@ -102,42 +105,48 @@ Desktop app for admin/student management.
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Projects  
-Automation / chatbot / ML experiments.
+### 🎓 Student Management System  
+Desktop application for admin/student management with grade handling and authentication.
 
-**Tech:** Python, APIs, AI Tools
+**Tech:** Java, Swing, JDBC, MySQL
 
-[![Repositories](https://img.shields.io/badge/View_Repos-black?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275?tab=repositories)
+[![Code](https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github)](https://github.com/Keshavbhardwaj1275)
 
 </td>
 
 <td width="50%" valign="top">
 
 ### 💼 Portfolio Website  
-Personal portfolio and project showcase.
+Modern portfolio website showcasing projects, skills, and achievements.
 
 **Tech:** React, Tailwind, Vercel
 
-[![Profile](https://img.shields.io/badge/Visit_Profile-blue?style=for-the-badge)](https://github.com/Keshavbhardwaj1275)
+[![Profile](https://img.shields.io/badge/VISIT_PROFILE-blue?style=for-the-badge)](https://github.com/Keshavbhardwaj1275)
 
 </td>
 </tr>
 </table>
+
 ---
 
 ## 📊 GitHub Stats
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Keshavbhardwaj1275&layout=compact&theme=tokyonight)
-
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Keshavbhardwaj1275&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keshavbhardwaj1275&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/keshav-bhardwaj-a2bb04215)
+<p align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/keshav-bhardwaj-a2bb04215)
 [![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail)](mailto:keshavbhardwaj1275@gmail.com)
+
+</p>
 
 ---
 
-<p align="center">⭐️ From Keshavbhardwaj1275 with dedication 🚀</p>
+<p align="center">⭐️ Building projects, solving problems, and growing every day 🚀</p>
